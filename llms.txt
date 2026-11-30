@@ -1,0 +1,14 @@
+# PHD Computing
+
+> Secure IT asset disposition, NIST-compliant data destruction and responsible electronics recycling for businesses in Massachusetts, New England and the Northeast. A small, direct team with low overhead, aimed at businesses unhappy with their current provider.
+
+Contact: (508) 479-0248, Paul@phdcomp.com
+
+## Pages
+- [Home](https://phdcomp.com/): overview
+- [Services](https://phdcomp.com/services.html): data destruction, pickup and logistics, electronics recycling, asset reporting, value recovery, program planning
+- [Data destruction](https://phdcomp.com/data-destruction.html): NIST-compliant destruction, certificate of destruction for every job, processing partner is NAID AAA certified
+- [Switch providers](https://phdcomp.com/switch.html): how to move from another provider
+- [FAQ](https://phdcomp.com/faq.html): common questions
+- [Our processing partner](https://phdcomp.com/partners.html)
+- [Request a quote](https://phdcomp.com/contact.html)
