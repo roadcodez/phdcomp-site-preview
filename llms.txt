@@ -1,13 +1,13 @@
 # PHD Computing
 
-> Secure IT asset disposition, NIST-compliant data destruction and responsible electronics recycling for businesses in Massachusetts, New England and the Northeast. A small, direct team with low overhead, aimed at businesses unhappy with their current provider.
+> Secure IT asset disposition, NIST-compliant data destruction and responsible electronics recycling for businesses in Massachusetts, the rest of New England, and New York. A small, direct team with low overhead, aimed at businesses unhappy with their current provider.
 
 Contact: (508) 479-0248, Paul@phdcomp.com
 Address: 41 Burncoat St, Worcester, MA 01605
 Hours: Monday-Friday, 9:00 AM-5:00 PM
 
 ## Key facts
-- PHD Computing performs secure IT asset disposition, data destruction and electronics recycling for businesses in Massachusetts, New England and the Northeast.
+- PHD Computing performs secure IT asset disposition, data destruction and electronics recycling for businesses in Massachusetts, the rest of New England, and New York.
 - Data destruction is NIST 800-88 compliant and performed by a NAID AAA certified processing partner.
 - Every job gets an itemized asset report and a certificate of destruction for audit records.
 - Witnessed, on-site destruction is available on request.
